@@ -1,0 +1,84 @@
+# Terminal Chatbot using Groq
+
+## Overview
+
+This project is a terminal-based AI chatbot developed using Python and the Groq API. The chatbot accepts user input through the terminal, sends the message to a Large Language Model (LLM), and displays the generated response.
+
+## Features
+
+- Interactive terminal-based chatbot
+- Real-time AI responses
+- User-friendly conversation flow
+- Exit option using `exit` or `quit`
+
+## Technologies Used
+
+- Python
+- Groq API
+
+## Project Structure
+
+```text
+project/
+│
+├── chatbot.py
+└── README.md
+```
+
+## Installation
+
+Install the required package:
+
+```bash
+pip install groq
+```
+
+## Configuration
+
+Add your Groq API key in `chatbot.py`:
+
+```python
+client = Groq(
+    api_key="YOUR_API_KEY"
+)
+```
+
+## Running the Chatbot
+
+Run the following command:
+
+```bash
+python chatbot.py
+```
+
+## Sample Execution
+
+```text
+You: Hello
+
+Bot: Hello! How can I assist you today?
+
+You: What is Python?
+
+Bot: Python is a high-level programming language used for web development, data science, artificial intelligence, and more.
+
+You: exit
+```
+
+## Workflow
+
+```text
+User Input
+     ↓
+Groq API
+     ↓
+Language Model
+     ↓
+Generated Response
+     ↓
+Terminal Output
+```
+
+## Author
+
+Keerthika
